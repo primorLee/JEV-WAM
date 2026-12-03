@@ -1,0 +1,23 @@
+{
+  "backbone": "${QWEN_MODEL_DIR}",
+  "alignment_checkpoint": "${EGO_OUTPUT_ROOT}/jev_alignment/training/alignment/weights-STEP.pt",
+  "alignment_data": "${EGO_OUTPUT_ROOT}/jev_alignment/alignment_data",
+  "dataset": "${EGO_OUTPUT_ROOT}/jev_choices",
+  "image_root": "${EGO_OUTPUT_ROOT}/jev_choices/images_dataset",
+  "output": "${EGO_OUTPUT_ROOT}/jev_selector",
+  "seed": 61110201,
+  "micro_batch": 1,
+  "epochs": 10,
+  "learning_rate": 1e-05,
+  "warmup_steps": 20,
+  "max_length": 16384,
+  "save_every": 50,
+  "validate_every": 110,
+  "validation_limit": null,
+  "deterministic_algorithms": true,
+  "world_size": 8,
+  "global_batch": 128,
+  "full_validation": true,
+  "early_stopping_patience": 2,
+  "schedule": "constant_terminal_lr"
+}

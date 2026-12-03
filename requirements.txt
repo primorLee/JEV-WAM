@@ -1,0 +1,30 @@
+# EGO preprocessing + JEV (stage 1 alignment, stage 2 selector).
+# Linux, Python 3.10 (recorded runtime: 3.10.16), CUDA GPUs with NCCL for JEV training.
+# Exact pins are the versions recorded for the JEV runs; lower bounds were not recorded.
+
+numpy==2.2.6
+scipy>=1.10
+torch==2.7.1
+torchvision==0.22.1
+transformers==5.20.0        # Qwen3.5 (Qwen3_5ForConditionalGeneration / Qwen3_5VisionModel)
+peft==0.21.2
+accelerate==1.10.1
+safetensors==0.8.0
+huggingface_hub==2.2.0
+tokenizers==0.23.3
+Pillow==12.3.0
+av==17.1.0                  # PyAV video decoding
+PyYAML==6.0.3
+pyarrow>=14
+pandas>=2.0
+opencv-python-headless>=4.8
+requests>=2.31
+tensorboard>=2.15
+matplotlib>=3.7
+pytest>=7
+
+# Human-hand frontends run in their own upstream environments and are NOT
+# installed from this file (see README, "External assets and environments"):
+#   HaWoR / WiLoR (ultralytics, hawor, wilor), ReViV, Point2Pose (point2pose,
+#   sam2, omegaconf), CoTracker3 (cotracker), Depth Anything V2
+#   (depth_anything_v2), Orient Anything V2 (vision_tower, vggt).

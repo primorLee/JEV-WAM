@@ -1,0 +1,21 @@
+{
+  "schema": "jev-ego-alignment-v1",
+  "stage": "exact_time_geometry_visual_representation",
+  "output": "training/alignment",
+  "image_root": "images_dataset",
+  "base": "Qwen/Qwen3.5-4B",
+  "trainable": "EGO temporal encoder and projection only; frozen Qwen vision targets",
+  "language_lora_training": false,
+  "width": 256,
+  "layers": 4,
+  "learning_rate": 0.0001,
+  "micro_batch": 8,
+  "accumulation": 8,
+  "global_batch": 128,
+  "epochs": 10,
+  "seed": 20261103,
+  "save_every": 20,
+  "validation_limit": 64,
+  "test_evaluation_during_training": false,
+  "automatic_selection_training": false
+}

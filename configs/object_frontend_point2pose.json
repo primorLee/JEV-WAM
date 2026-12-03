@@ -1,0 +1,24 @@
+{
+  "backend": "point2pose",
+  "upstream_repo": "https://github.com/tzuyuan/point-to-pose",
+  "upstream_commit": "51856226610df75e5c06e8de545bd27f7c4ba99c",
+  "upstream_profile": "configs/realsense/default.yaml",
+  "tracker": "tapir_crop",
+  "tracker_resolution": [
+    256,
+    256
+  ],
+  "tracker_refinement_iterations": 1,
+  "tracker_query_chunk_size": 2048,
+  "segmenter": "SAM2.1 small real-time",
+  "per_frame_debug_images": false,
+  "input": "aligned RGB-D with calibrated RGB intrinsics and explicit timestamps",
+  "depth_units_per_meter_required": true,
+  "monocular_depth_fallback": false,
+  "initialization": "automatic SAM2 candidates ranked against observed hand keypoints; no object-name list or manual clicks",
+  "pose_convention": "object_to_current_optical_camera = motion_from_initial_camera @ initial_object_pose",
+  "object_axis_convention": "upstream initial observed-surface OBB; not guaranteed to match dataset semantic axes",
+  "output_fps": 20.0,
+  "output_schema": "existing ICT29 with interleaved rotation columns and explicit validity masks",
+  "automatic_training_ingestion": false
+}

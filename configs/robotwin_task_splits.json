@@ -1,0 +1,254 @@
+{
+  "schema": "robotwin-task-splits-v1",
+  "source": {
+    "repository": "lerobot/robotwin_unified",
+    "revision": "1287871839fae2296bc27b88a5457c3e1eba8e1f",
+    "episodes_per_task": 550,
+    "episode_order": "task-major, alphabetical task order"
+  },
+  "validation_task_ids": [
+    4,
+    13,
+    36
+  ],
+  "test_task_ids": [
+    2,
+    6,
+    46
+  ],
+  "note": "Held-out tasks are excluded from every training role (A, B and negative candidates); the remaining 44 tasks form the training pool. supervised_training_task_ids lists, for reference, the training tasks that keep at least one labelled training window in the shared B-window set produced by tools/build_robotwin_bimanual.py --round-task-holdout followed by tools/build_jev_stage_windows.py; regenerate it from your own build.",
+  "supervised_training_task_ids": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14,
+    16,
+    17,
+    19,
+    25,
+    27,
+    28,
+    29,
+    32,
+    35,
+    37,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    47,
+    48,
+    49
+  ],
+  "tasks": [
+    {
+      "task_id": 0,
+      "task": "adjust_bottle"
+    },
+    {
+      "task_id": 1,
+      "task": "beat_block_hammer"
+    },
+    {
+      "task_id": 2,
+      "task": "blocks_ranking_rgb"
+    },
+    {
+      "task_id": 3,
+      "task": "blocks_ranking_size"
+    },
+    {
+      "task_id": 4,
+      "task": "click_alarmclock"
+    },
+    {
+      "task_id": 5,
+      "task": "click_bell"
+    },
+    {
+      "task_id": 6,
+      "task": "dump_bin_bigbin"
+    },
+    {
+      "task_id": 7,
+      "task": "grab_roller"
+    },
+    {
+      "task_id": 8,
+      "task": "handover_block"
+    },
+    {
+      "task_id": 9,
+      "task": "handover_mic"
+    },
+    {
+      "task_id": 10,
+      "task": "hanging_mug"
+    },
+    {
+      "task_id": 11,
+      "task": "lift_pot"
+    },
+    {
+      "task_id": 12,
+      "task": "move_can_pot"
+    },
+    {
+      "task_id": 13,
+      "task": "move_pillbottle_pad"
+    },
+    {
+      "task_id": 14,
+      "task": "move_playingcard_away"
+    },
+    {
+      "task_id": 15,
+      "task": "move_stapler_pad"
+    },
+    {
+      "task_id": 16,
+      "task": "open_laptop"
+    },
+    {
+      "task_id": 17,
+      "task": "open_microwave"
+    },
+    {
+      "task_id": 18,
+      "task": "pick_diverse_bottles"
+    },
+    {
+      "task_id": 19,
+      "task": "pick_dual_bottles"
+    },
+    {
+      "task_id": 20,
+      "task": "place_a2b_left"
+    },
+    {
+      "task_id": 21,
+      "task": "place_a2b_right"
+    },
+    {
+      "task_id": 22,
+      "task": "place_bread_basket"
+    },
+    {
+      "task_id": 23,
+      "task": "place_bread_skillet"
+    },
+    {
+      "task_id": 24,
+      "task": "place_burger_fries"
+    },
+    {
+      "task_id": 25,
+      "task": "place_can_basket"
+    },
+    {
+      "task_id": 26,
+      "task": "place_cans_plasticbox"
+    },
+    {
+      "task_id": 27,
+      "task": "place_container_plate"
+    },
+    {
+      "task_id": 28,
+      "task": "place_dual_shoes"
+    },
+    {
+      "task_id": 29,
+      "task": "place_empty_cup"
+    },
+    {
+      "task_id": 30,
+      "task": "place_fan"
+    },
+    {
+      "task_id": 31,
+      "task": "place_mouse_pad"
+    },
+    {
+      "task_id": 32,
+      "task": "place_object_basket"
+    },
+    {
+      "task_id": 33,
+      "task": "place_object_scale"
+    },
+    {
+      "task_id": 34,
+      "task": "place_object_stand"
+    },
+    {
+      "task_id": 35,
+      "task": "place_phone_stand"
+    },
+    {
+      "task_id": 36,
+      "task": "place_shoe"
+    },
+    {
+      "task_id": 37,
+      "task": "press_stapler"
+    },
+    {
+      "task_id": 38,
+      "task": "put_bottles_dustbin"
+    },
+    {
+      "task_id": 39,
+      "task": "put_object_cabinet"
+    },
+    {
+      "task_id": 40,
+      "task": "rotate_qrcode"
+    },
+    {
+      "task_id": 41,
+      "task": "scan_object"
+    },
+    {
+      "task_id": 42,
+      "task": "shake_bottle"
+    },
+    {
+      "task_id": 43,
+      "task": "shake_bottle_horizontally"
+    },
+    {
+      "task_id": 44,
+      "task": "stack_blocks_three"
+    },
+    {
+      "task_id": 45,
+      "task": "stack_blocks_two"
+    },
+    {
+      "task_id": 46,
+      "task": "stack_bowls_three"
+    },
+    {
+      "task_id": 47,
+      "task": "stack_bowls_two"
+    },
+    {
+      "task_id": 48,
+      "task": "stamp_seal"
+    },
+    {
+      "task_id": 49,
+      "task": "turn_switch"
+    }
+  ]
+}

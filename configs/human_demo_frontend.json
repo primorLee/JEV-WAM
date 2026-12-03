@@ -1,0 +1,43 @@
+{
+  "backend": "hawor",
+  "upstream_repo": "https://github.com/ThunderVVV/HaWoR",
+  "upstream_commit": "66c7d4108d58a716deccd192cb7645170cdc7bd7",
+  "weights_revision": "da6335f47f9806308992d5ae1002a4cc5f7252c2",
+  "joint_order": "OpenPose21",
+  "five_point_indices": [
+    0,
+    2,
+    4,
+    5,
+    8
+  ],
+  "point_names": [
+    "wrist",
+    "thumb_mcp",
+    "thumb_tip",
+    "index_mcp",
+    "index_tip"
+  ],
+  "output_fps": 20.0,
+  "close_distance_m": 0.035,
+  "open_distance_m": 0.055,
+  "require_detector_observation": true,
+  "world_reconstruction_enabled": false,
+  "object_completion": {
+    "backend": "point2pose",
+    "config": "configs/object_frontend_point2pose.json",
+    "entrypoint_flag": "--rgbd-manifest",
+    "automatic_training_ingestion": false
+  },
+  "rgb_object_completion": {
+    "entrypoint_flag": "--object-text",
+    "detector": "Grounding DINO tiny",
+    "segmentation": "SAM ViT-B",
+    "depth": "Depth Anything V2 metric Hypersim small",
+    "orientation": "Orient Anything V2",
+    "tracking": "CoTracker3 scaled_offline",
+    "camera_motion": "static-background PnP; preprocessing metadata only",
+    "frame": "first optical camera",
+    "automatic_training_ingestion": false
+  }
+}
