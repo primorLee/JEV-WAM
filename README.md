@@ -12,7 +12,7 @@
 
 <p align="center">
   <sup>1</sup>University of Macau · <sup>2</sup>BYBOT Robotics · <sup>3</sup>City University of Hong Kong (Dongguan) · <sup>4</sup>Imperial College London ·
-  <sup>5</sup>Hunan University · <sup>6</sup>The University of Hong Kong · <sup>7</sup>The Hong Kong University of Science and Technology (Guangzhou) · <sup>8</sup>University of Southern California · <sup>9</sup>Fudan University ·
+  <sup>5</sup>Hunan University · <sup>6</sup>The University of Hong Kong · <sup>7</sup>The Hong Kong University of Science and Technology (GZ) · <sup>8</sup>University of Southern California · <sup>9</sup>Fudan University ·
   <sup>10</sup>Tsinghua University · <sup>11</sup>X Star Technology · <sup>12</sup>Microsoft · <sup>13</sup>Veloxis AI ·
   <sup>14</sup>Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ) · <sup>15</sup>Sun Yat-sen University ·
   <sup>16</sup>North Carolina State University · <sup>17</sup>Yixin
