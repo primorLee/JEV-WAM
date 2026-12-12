@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://primorlee.github.io/JEV-WAM/"><b>Project Page</b></a> ·
-  <b>arXiv</b> (coming soon) ·
+  <a href="https://arxiv.org/abs/2612.09104"><b>arXiv</b></a> ·
   <a href="https://huggingface.co/wenqqqq/JEV-WAM"><b>Weights</b></a> ·
   <a href="https://huggingface.co/datasets/wenqqqq/JEV-WAM"><b>Data</b></a>
 </p>
@@ -43,7 +43,7 @@ robot it follows bare-hand videos zero-shot, retaining 90% of its robot-demonstr
 ## Release plan
 
 - [x] Project page
-- [ ] arXiv paper
+- [x] [arXiv paper](https://arxiv.org/abs/2612.09104)
 - [x] EGO representation and JEV segment selector code (partial release, this repository)
 - [ ] World action model, action expert and evaluation code
 - [ ] Model weights
@@ -231,7 +231,7 @@ These parts are planned for a later release:
              and Zhang, Lei and Cao, Heng and Liu, Qunyou and Yin, Dongfu
              and Dong, Haoye and Guo, Shengran and Zhai, Wei and Wang, Chenpeng
              and Shan, Yuhu},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.09104},
   year    = {2026}
 }
 ```
